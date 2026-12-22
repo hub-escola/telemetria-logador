@@ -16,7 +16,7 @@
     "@opentelemetry/api-logs": "^0.223.2"
   },
   "devDependencies": {
-    "@opentelemetry/api-logs": "0.223.2",
+    "@opentelemetry/api-logs": "0.223.3",
     "@types/node": "^22.0.0",
     "typescript": "^5.5.3"
   }
